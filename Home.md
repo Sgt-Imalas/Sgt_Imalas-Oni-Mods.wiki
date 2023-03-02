@@ -1,1 +1,1 @@
-Welcome to my Mod-Wiki
+[Wiki wip here](https://sgt-imalas.github.io/Wiki/)
