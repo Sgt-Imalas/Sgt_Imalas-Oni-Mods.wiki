@@ -1,2 +1,0 @@
-* Rocketry Expanded
-* Logic Satellites
