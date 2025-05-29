@@ -2,10 +2,33 @@
 
 Welcome to the Dupery (Fixed) wiki!
 
-To learn how to use the mod, see: [[Mod Instruction Manual|Mod Instruction Manual]]
+This entry is focussed on the changes and adjustments I have done to keep the mod updated
 
-Or, if you want to know how to make a custom character mod, go here: [[Custom Character Mods|Custom Character Mods]]
+To learn how to use the mod and the basics of creating and editing personalities, check out [Barleys original wiki](https://github.com/Barleytree/Dupery/wiki)
 
-## Custom Personalities
+## Adjusted File Locations
+previously, the OVERRIDE files were stored directly in the mod folder. This led to any changes getting deleted on mod update.
+To avoid this issue in the future, these files have been moved to `mods/config/DuperyConfigs`, where they are safe from mod update influx.
 
-tba
+Make sure you edit those files and not any remaining ones in the mod folder if you want to edit the personalities.
+
+## Custom Bionic Duplicants
+Dupery Fixed supports bionic duplicant personalities.
+To define a custom personality as bionic, set the field `Model` to `BionicMinion`
+More about that under "More Personality Fields"
+
+## More Personality Fields
+Dupery Fixed adds a number of new fields you can set to further customize your duplicants.
+Fields marked as "Supports Custom Anim" can use fully custom made anims
+
+The following fields are supported:
+
+
+
+| Field Name | Value Range| Whats it for?  | Supports Custom Anim |
+|---|---|---|---|
+| Printable  | true/false | Defines if the personality should show up in the printing pod | - |
+| Randomize | true/false | Randomize the individual body parts of the dupe | - |
+| Starting Minion | true/false | Defines if the duplicant can show up in the starter screen | -  |
+
+
