@@ -33,6 +33,7 @@ The following fields are supported:
 | Model | `{ "Minion", "BionicMinion" }` | Defines the duplicant model. Omitting this entry will default to a standard duplicant|-|
 |Name| string | sets the personality name | - |
 |Description| string | sets the personality description | - |
-| Gender| `{ "Female", "NB", "Male" }`
+| Gender| `{ "Female", "NB", "Male" }` | sets the duplicant gender, if left empty it defaults to `NB`| - |
+| PersonalityType|` { "Doofy", "Cool", "Grumpy", "Sweet" }`| old personalitytype system that got scrapped, doesnt do anything in vanilla (maybe a mod will make use of it), defaults to `Doofy`| - |
 
 
