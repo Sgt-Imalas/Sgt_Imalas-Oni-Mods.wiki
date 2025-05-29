@@ -29,6 +29,10 @@ The following fields are supported:
 |---|---|---|---|
 | Printable  | true/false | Defines if the personality should show up in the printing pod | - |
 | Randomize | true/false | Randomize the individual body parts of the dupe | - |
-| Starting Minion | true/false | Defines if the duplicant can show up in the starter screen | -  |
+| Starting Minion | true/false | Defines if the duplicant can show up in the starter screen | - |
+| Model | `{ "Minion", "BionicMinion" }` | Defines the duplicant model. Omitting this entry will default to a standard duplicant|-|
+|Name| string | sets the personality name | - |
+|Description| string | sets the personality description | - |
+| Gender| `{ "Female", "NB", "Male" }`
 
 
