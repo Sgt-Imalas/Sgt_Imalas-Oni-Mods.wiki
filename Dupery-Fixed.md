@@ -36,8 +36,8 @@ The following fields are supported:
 | Gender| `{ "Female", "NB", "Male" }` | sets the duplicant gender, if left empty it defaults to `NB`| - |
 | PersonalityType |`{ "Doofy", "Cool", "Grumpy", "Sweet" }`| old personalitytype system that got scrapped, doesnt do anything in vanilla (maybe a mod will make use of it), defaults to `Doofy`| - |
 | CongenitalTrait | any trait id | a trait the duplicant is guaranteed to generate with. Example: frostproof on FPPs Freya| - |
-| StressTrait | standard duplicants: {"Aggressive", "StressVomiter", "UglyCrier", "BingeEater", "Banshee"}, bionic duplicants: {"StressShocker"}| the stress reaction of the duplicant. bionic duplicants only have one type of stress reaction atm | - |
-| JoyTrait |  standard duplicants: {"BalloonArtist", "SparkleStreaker", "StickerBomber", "SuperProductive", "HappySinger"}, bionic duplicants: {"DataRainer", "RoboDancer"}| the overjoyed response of the duplicant| - |
+| StressTrait | standard duplicants: `{"Aggressive", "StressVomiter", "UglyCrier", "BingeEater", "Banshee"}`, bionic duplicants: `{"StressShocker"}`| the stress reaction of the duplicant. bionic duplicants only have one type of stress reaction atm | - |
+| JoyTrait |  standard duplicants: `{"BalloonArtist", "SparkleStreaker", "StickerBomber", "SuperProductive", "HappySinger"}`, bionic duplicants: `{"DataRainer", "RoboDancer"}`| the overjoyed response of the duplicant| - |
 | StickerType | `{"sticker", "glitter", "glowinthedark"}`| defines the type of stickers the duplicant hands out. Only has an effect if the duplicant has the "StickerBomber" JoyTrait. Defaults to "sticker" if left empty| - |
 |HeadShape| check reference sheet | The head (color/shape) of the duplicant | yes |
 |Neck |check reference sheet | the neck scarf of the duplicants suit | no |
