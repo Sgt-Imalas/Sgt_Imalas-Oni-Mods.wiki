@@ -42,7 +42,7 @@ The following fields are supported:
 |HeadShape| check reference sheet | The head (color/shape) of the duplicant | yes |
 |Neck |check reference sheet | the neck scarf of the duplicants suit | no |
 |Mouth |check reference sheet | the mouth and cheek color of the duplicant. If you make something custom here, make sure to also look into making a custom anim for SpeechMouth as well. Defaults to HeadShape as it shares the cheeks| yes |
-|SpeechMouth|`{0,6,8}` or custom anim| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim (see SpeechMonitorKanimOverride), make sure this value points at the correct symbol in that kanim | (yes, see SpeechMonitorKanimOverride) |
+|SpeechMouth|`{0,6,8}` or custom anim| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim (see SpeechMonitorKanimOverride), make sure this value points at the correct symbol in that kanim | (yes) |
 | SpeechMonitorKanimOverride| valid kanim | This field allows to override the default SpeechMouth animation with a custom one. If you intent to create a custom anim here, use `anim_mouth_flap` as a starter point | defines one |
 |Eyes|check reference sheet| the eyes of the duplicant | yes|
 | Hair |check reference sheet| Hair (and everything else attached to the head) of the duplicant| yes |
