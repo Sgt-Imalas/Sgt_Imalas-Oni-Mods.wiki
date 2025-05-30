@@ -63,6 +63,7 @@ The following fields are supported:
 ## DreamIcons
 Dreamicons are these icons used in the supply closet to represent duplicants:
 <img width="379" alt="{FFC618EC-03F2-44C7-86A5-BD0049AED8D9}" src="https://github.com/user-attachments/assets/d644a260-407a-4789-9df0-7d1d9bb30f6e" />
+
 Dupery Fixed features a (somewhat scuffed) automatic generation of these icons from the sprite sheets, but it also allows you to automatically load custom dream icons you created.
 
 for that, create a new folder "dreamicons" inside your addon mods root directory (`[yourMod]/dreamicons`).
