@@ -23,6 +23,10 @@ Fields marked as "Supports Custom Anim" can use fully custom made anims
 
 Enby in the 'Burgh made a nice updated reference table for various body parts, make sure to check that out [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTemXI7wqj3LFEaBhsMZd3ABdETEMmnAONiNdZgsNw7GtkKMfmVFDLu2_13HCpX_t2eo4D4QCerbes8/pubhtml?gid=1074470193&amp;single=true)
 
+![ONI_hair_vanilla_bionicupdate](https://github.com/user-attachments/assets/080b9bc5-0255-4f4e-968f-152d95e477f8)
+![ONI_body_bionicupdate](https://github.com/user-attachments/assets/4e8848fe-df78-4378-bcb0-3309f788a9db)
+![ONI_accessories_bionicupdate](https://github.com/user-attachments/assets/9ac3389f-5af6-4a86-a300-bb4a2e058a26)
+
 The following fields are supported:
 
 | Field Name | Value Range| Whats it for?  | Supports Custom Anim |
@@ -56,4 +60,11 @@ The following fields are supported:
 | ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
 | LegSkin|check reference sheet| the leg skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
 
+## DreamIcons
+Dreamicons are these icons used in the supply closet to represent duplicants:
+<img width="379" alt="{FFC618EC-03F2-44C7-86A5-BD0049AED8D9}" src="https://github.com/user-attachments/assets/d644a260-407a-4789-9df0-7d1d9bb30f6e" />
+Dupery Fixed features a (somewhat scuffed) automatic generation of these icons from the sprite sheets, but it also allows you to automatically load custom dream icons you created.
 
+for that, create a new folder "dreamicons" inside your addon mods root directory (`[yourMod]/dreamicons`).
+Put your custom dreamicon images into that folder, named in the format "dreamicon_[personality_id].png"
+Dupery will then automatically load those icons and put them into the supply closet
