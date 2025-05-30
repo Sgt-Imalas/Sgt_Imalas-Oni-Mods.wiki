@@ -8,17 +8,23 @@ To learn how to use the mod and the basics of creating and editing personalities
 
 ## Adjusted File Locations
 previously, the OVERRIDE files were stored directly in the mod folder. This led to any changes getting deleted on mod update.
+
 To avoid this issue in the future, these files have been moved to `mods/config/DuperyConfigs`, where they are safe from mod update influx.
+
 
 Make sure you edit those files and not any remaining ones in the mod folder if you want to edit the personalities.
 
 ## Custom Bionic Duplicants
+
 Dupery Fixed supports bionic duplicant personalities.
-To define a custom personality as bionic, set the field `Model` to `BionicMinion`
+
+To define a custom personality as bionic, set the field `Model` to `BionicMinion`,
 More about that under "More Personality Fields"
 
 ## More Personality Fields
+
 Dupery Fixed adds a number of new fields you can set to further customize your duplicants.
+
 Fields marked as "Supports Custom Anim" can use fully custom made anims
 
 Enby in the 'Burgh made a nice updated reference table for various body parts, make sure to check that out [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTemXI7wqj3LFEaBhsMZd3ABdETEMmnAONiNdZgsNw7GtkKMfmVFDLu2_13HCpX_t2eo4D4QCerbes8/pubhtml?gid=1074470193&amp;single=true)
@@ -67,5 +73,7 @@ Dreamicons are these icons used in the supply closet to represent duplicants:
 Dupery Fixed features a (somewhat scuffed) automatic generation of these icons from the sprite sheets, but it also allows you to automatically load custom dream icons you created.
 
 for that, create a new folder "dreamicons" inside your addon mods root directory (`[yourMod]/dreamicons`).
+
 Put your custom dreamicon images into that folder, named in the format "dreamicon_[personality_id].png"
+
 Dupery will then automatically load those icons and put them into the supply closet
