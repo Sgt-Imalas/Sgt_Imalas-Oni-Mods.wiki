@@ -1,12 +1,10 @@
-# Dupery (Fixed)
-
 Welcome to the Dupery (Fixed) wiki!
 
 This entry is focussed on the changes and adjustments I have done to keep the mod updated
 
 To learn how to use the mod and the basics of creating and editing personalities, check out [Barleys original wiki](https://github.com/Barleytree/Dupery/wiki)
 
-## Adjusted File Locations
+# Adjusted File Locations
 previously, the OVERRIDE files were stored directly in the mod folder. This led to any changes getting deleted on mod update.
 
 To avoid this issue in the future, these files have been moved to `mods/config/DuperyConfigs`, where they are safe from mod update influx.
@@ -14,14 +12,14 @@ To avoid this issue in the future, these files have been moved to `mods/config/D
 
 Make sure you edit those files and not any remaining ones in the mod folder if you want to edit the personalities.
 
-## Custom Bionic Duplicants
+# Custom Bionic Duplicants
 
 Dupery Fixed supports bionic duplicant personalities.
 
 To define a custom personality as bionic, set the field `Model` to `BionicMinion`,
 More about that under "More Personality Fields"
 
-## More Personality Fields
+# More Personality Fields
 
 Dupery Fixed adds a number of new fields you can set to further customize your duplicants.
 
@@ -66,7 +64,7 @@ The following fields are supported:
 | ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
 | LegSkin|check reference sheet| the leg skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
 
-## DreamIcons
+# DreamIcons
 Dreamicons are these icons used in the supply closet to represent duplicants:
 <img width="379" alt="{FFC618EC-03F2-44C7-86A5-BD0049AED8D9}" src="https://github.com/user-attachments/assets/d644a260-407a-4789-9df0-7d1d9bb30f6e" />
 
