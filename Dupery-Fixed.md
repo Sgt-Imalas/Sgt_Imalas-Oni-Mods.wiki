@@ -48,21 +48,37 @@ The following fields are supported:
 | JoyTrait |  standard duplicants: `{"BalloonArtist", "SparkleStreaker", "StickerBomber", "SuperProductive", "HappySinger"}`, bionic duplicants: `{"DataRainer", "RoboDancer"}`| the overjoyed response of the duplicant| - |
 | StickerType | `{"sticker", "glitter", "glowinthedark"}`| defines the type of stickers the duplicant hands out. Only has an effect if the duplicant has the "StickerBomber" JoyTrait. Defaults to "sticker" if left empty| - |
 |HeadShape| check reference sheet | The head (color/shape) of the duplicant | yes |
-|Neck |check reference sheet | the neck scarf of the duplicants suit | no |
-|Mouth |check reference sheet | the mouth and cheek color of the duplicant. If you make something custom here, make sure to also look into making a custom anim for SpeechMouth as well. Defaults to HeadShape as it shares the cheeks| yes |
-|SpeechMouth|`{0,6,8}` or custom index| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim (see SpeechMonitorKanimOverride), make sure this value points at the correct symbol in that kanim | (yes) |
-| SpeechMonitorKanimOverride| valid kanim | This field allows to override the default SpeechMouth animation with a custom one. If you intent to create a custom anim here, use `anim_mouth_flap` as a starter point | defines one |
+|Neck |check reference sheet | the neck scarf of the duplicants suit | yes |
+|Mouth |check reference sheet | the mouth and cheek color of the duplicant. If you make something custom here, make sure to also look into making a custom anim for SpeechMouth as well. if you make a custom mouth symbol override, also add one for cheeks. Defaults to HeadShape as it shares the cheeks| yes |
+|SpeechMouth|`{0,6,8}` or custom index| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim, make sure this value points at the correct symbol in that kanim | yes |
 |Eyes|check reference sheet| the eyes of the duplicant | yes|
 | Hair |check reference sheet| Hair (and everything else attached to the head) of the duplicant| yes |
-| Body |check reference sheet| the main body of the duplicant | no |
-| Belt |check reference sheet| the belt of the duplicant | no |
-| Cuff |check reference sheet| the wrist cuffs of the duplicant. Ideally sync it with Hand| no |
-| Foot|check reference sheet| the feet of the duplicant | no |
-| Hand|check reference sheet| the gloves of the duplicant. Ideally sync it with Cuff | no |
-| Pelvis|check reference sheet| the underwear of the duplicant. Ideally sync it with Leg| no |
-| Leg|check reference sheet| the pants of the duplicant. Ideally sync it with Pelvis | no |
-| ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
-| LegSkin|check reference sheet| the leg skin color of the duplicant in shorter outfits. Defaults to HeadShape value| no |
+| Body |check reference sheet| the main body of the duplicant | yes |
+| Belt |check reference sheet| the belt of the duplicant | yes |
+| Cuff |check reference sheet| the wrist cuffs of the duplicant. Ideally sync it with Hand| yes |
+| Foot|check reference sheet| the feet of the duplicant | yes |
+| Hand|check reference sheet| the gloves of the duplicant. Ideally sync it with Cuff | yes |
+| Pelvis|check reference sheet| the underwear of the duplicant. Ideally sync it with Leg| yes |
+| Leg|check reference sheet| the pants of the duplicant. Ideally sync it with Pelvis | yes |
+| ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Defaults to HeadShape value| yes |
+| LegSkin|check reference sheet| the leg skin color of the duplicant in shorter outfits. Defaults to HeadShape value| yes |
+
+# Custom Override Considerations
+## Custom Mouth / Headshape
+If you decide to make a custom headshape with a new color, you might also want to add a custom Mouth anim, because a few mouth anims contain a skin colored cheek. There is also a separate "Cheek" symbol thats directly dependent on the mouth, so a custom mouth should also include custom cheek symbols in the custom kanim file.
+
+My recommendation for these sort of custom anims is to take the game animation "head_swap" and convert it to scml.
+
+Then delete all but 1 set of symbols and open it once in spriter. Save it as a new file, that new file will contain only one set of symbols in its data.
+
+Next, rename the png files to your custom name (recommendation: powertools power rename) and open the scml file with a text editor (ideally notepad++ or VSCode) to apply the renaming there as well.
+
+This ensures you keep the anchor points of the symbols saved.
+The headshape should have the symbols 0 - 3, the cheek should have the symbols 15 and 16 and the custom mouth should have the symbols 0 - 54
+
+if the mouth has some oddities to it (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
+
+LegSkin and ArmSkin also share the skin color with the headshape, but are only visible in short custom clothing.
 
 # DreamIcons
 Dreamicons are these icons used in the supply closet to represent duplicants:
