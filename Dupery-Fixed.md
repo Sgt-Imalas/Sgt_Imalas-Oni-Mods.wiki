@@ -60,7 +60,7 @@ The following fields are supported:
 | Hand|check reference sheet| the gloves of the duplicant. Ideally sync it with Cuff | yes |
 | Pelvis|check reference sheet| the underwear of the duplicant. Ideally sync it with Leg| yes |
 | Leg|check reference sheet| the pants of the duplicant. Ideally sync it with Pelvis | yes |
-| ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Defaults to HeadShape value| yes |
+| ArmSkin|check reference sheet| the arm skin color of the duplicant in shorter outfits. Check custom override section for custom anim! Defaults to HeadShape value| yes |
 | LegSkin|check reference sheet| the leg skin color of the duplicant in shorter outfits. Defaults to HeadShape value| yes |
 
 # Custom Override Considerations
@@ -76,9 +76,14 @@ Next, rename the png files to your custom name (recommendation: powertools power
 This ensures you keep the anchor points of the symbols saved.
 The headshape should have the symbols 0 - 3, the cheek should have the symbols 15 and 16 and the custom mouth should have the symbols 0 - 54
 
-if the mouth has some oddities to it (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
+## Custom looking mouth talking
+If the mouth has some visible oddities to it that aren't custom colored cheeks (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
+Otherwise the dupe mouth will turn "normal" when it is holding downtime conversations.
 
+## Custom Arm/Leg skin color
 LegSkin and ArmSkin also share the skin color with the headshape, but are only visible in short custom clothing.
+
+ArmSkin is split into two symbols, arm_lower_[X] and arm_upper_[X]. If you intend on making full body custom skin color, set the value for ArmSkin to "arm_[custom]", it will look for "arm_lower_[custom]" and "arm_upper_[custom]" symbol overrides automatically
 
 # DreamIcons
 Dreamicons are these icons used in the supply closet to represent duplicants:
