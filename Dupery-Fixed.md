@@ -77,7 +77,7 @@ This ensures you keep the anchor points of the symbols saved.
 The headshape should have the symbols 0 - 3, the cheek should have the symbols 15 and 16 and the custom mouth should have the symbols 0 - 54
 
 ## Custom looking mouth talking
-If the mouth has some visible oddities to it that aren't custom colored cheeks (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
+If the mouth has some visible oddities to it that aren't just custom colored cheeks (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
 Otherwise the dupe mouth will turn "normal" when it is holding downtime conversations.
 
 ## Custom Arm/Leg skin color
