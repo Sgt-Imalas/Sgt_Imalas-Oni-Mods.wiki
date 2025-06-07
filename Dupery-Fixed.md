@@ -50,8 +50,8 @@ The following fields are supported:
 |HeadShape| check reference sheet | The head (color/shape) of the duplicant | yes |
 |Neck |check reference sheet | the neck scarf of the duplicants suit | yes |
 |Mouth |check reference sheet | the mouth and cheek color of the duplicant. If you make something custom here, make sure to also look into making a custom anim for SpeechMouth as well. if you make a custom mouth symbol override, also add one for cheeks. Defaults to HeadShape as it shares the cheeks| yes |
-|SpeechMouth|`{0,6,8}` or custom index| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim, make sure this value points at the correct symbol in that kanim | yes |
-|Eyes|check reference sheet| the eyes of the duplicant | yes|
+|SpeechMouth|`{0,6,8}` or custom index| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim, make sure this value points at the correct symbol in that kanim Check the Custom Anim section below! | yes|
+|Eyes|check reference sheet| the eyes of the duplicant. If you make something custom here, make sure to also look into making a custom blinking anim. Check the Custom Anim section below! | yes|
 | Hair |check reference sheet| Hair (and everything else attached to the head) of the duplicant| yes |
 | Body |check reference sheet| the main body of the duplicant | yes |
 | Belt |check reference sheet| the belt of the duplicant | yes |
@@ -76,9 +76,28 @@ Next, rename the png files to your custom name (recommendation: powertools power
 This ensures you keep the anchor points of the symbols saved.
 The headshape should have the symbols 0 - 3, the cheek should have the symbols 15 and 16 and the custom mouth should have the symbols 0 - 54
 
-## Custom looking mouth talking
+## Custom Animations
+Duplicants have a few separate animations that contain symbols. If you go for a custom symbol for one of the following, consider adding a anim to support these:
+[NOTE: THIS IS CURRENTLY NOT RELEASED YET; IT WILL BE ENABLED WITH THE PPP DLC RELEASE]
+### Custom Eyes - Blinking
+Duplicants blinking with their eyes is defined in the kanim "anim_blinks". 
+
+Inside that kanim, there is one anim for each existing eye type in the format "eye_(number)"
+
+If you have custom eyes, you want to include a clone of that kanim with the name "anim_{Eye}_blinks", with "Eye" being equal to your custom eye symbol name. Inside that kanim there should be a single animation with the same name as your Eye symbol.
+
+Here's an unedited blink kanim: [anim_blinks.zip](https://github.com/user-attachments/files/20635964/anim_blinks.zip)
+
+### Custom Mouth - Talking
+When duplicants are idle talking to others, they do that via the external kanim "anim_mouth_flap".
+
 If the mouth has some visible oddities to it that aren't just custom colored cheeks (like for example mouth 6, a custom shape), make sure to also include a custom variant of the "anim_mouth_flap" anim in your mod, named "anim_{Mouth}_flap", with {Mouth} being the string you have for your Mouth field.
+
 Otherwise the dupe mouth will turn "normal" when it is holding downtime conversations.
+
+The field SpeechMouth should point at the internal animation index of your new custom kanim (the example file below has 0, 6 and 8 in it)
+
+Here's an unedited mouth flap kanim: [anim_mouth_flap.zip](https://github.com/user-attachments/files/20635996/anim_mouth_flap.zip)
 
 ## Custom Arm/Leg skin color
 LegSkin and ArmSkin also share the skin color with the headshape, but are only visible in short custom clothing.
