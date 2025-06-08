@@ -35,6 +35,10 @@ Create a crash report in the [Bug Tracker](https://github.com/Sgt-Imalas/Sgt_Ima
 Make sure to include a full log file that includes the crash:
 
 ## Sending a Log
+The log file is required to determine what part of the mod is crashing.
+Always include it in the reserved section of the crash report.
+
+Also make sure that you **don't** have the mod called "Debug Console" installed, as it completely breaks the normal logging of the game, making the log file useless for debugging.
 ### The log file location:
 **Windows:** `C:\Users\%username%\AppData\LocalLow\Klei\Oxygen Not Included\Player.log`   
 **Mac:** `~/Library/Logs/Klei/Oxygen Not Included/Player.log`  
