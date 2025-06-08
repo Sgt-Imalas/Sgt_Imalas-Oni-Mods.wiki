@@ -1,7 +1,7 @@
 # It crashes - what now?
 First make sure that your mod is up to date.
 
-Since the games' updating system is beyond buggy, it is mandatory to have [Mod Updater](https://steamcommunity.com/workshop/filedetails/?id=2018291283) installed. The so called "mod manager by ony" is not a valid replacement, as it contains several bugs that amplify the updating system.
+Since the games' updating system is beyond buggy, it is mandatory to have [Mod Updater](https://steamcommunity.com/workshop/filedetails/?id=2018291283) installed. The so called "mod manager by ony" is not a valid replacement, as it contains several bugs that amplify the updating systems' issues.
 
 Then use the "Force Update" button on the mod in the mods screen and let mod updater handle the update.
 
