@@ -11,14 +11,14 @@ If that does not work, make sure it's not one of the following issues:
 Sometimes, a mod will seemingly go into a restart loop, requesting a restart each time you boot up the game.
 
 This is caused by either OneDrive or microsoft controlled folder access, but most likely the former.
-go to the [OneDrive](https://github.com/Sgt-Imalas/Sgt_Imalas-Oni-Mods/wiki/Troubleshooter-Guide#onedrive) section on how to fix that.
+go to the [OneDrive](#onedrive) section on how to fix that.
 
 ## Mod marked as incompatible
 A mod marked as suddenly incompatible is the result of an extraction error; the game failed to properly extract the mod zip to the mod folder.
 This can be caused by a few things:
 * Vanilla bug: the internal mod updating system can sometimes fail at extracting the zip due to internal race conditions. Install mod updater to prevent that.
 * Ony Mod Manager: this mod's shoddy coding practices severely amplify the vanilla bug due to having arbitrary installation fail conditions built in for no reason. Uninstall and unsubscribe from this mod and get Mod Updater instead.
-* OneDrive: When OneDrive has broken folder permissions, the game will sometimes be able to remove the old mod installation, but fail at extracting the new files to the folder, leaving it empty and thus marked as "incompatible". Go to the [OneDrive](https://github.com/Sgt-Imalas/Sgt_Imalas-Oni-Mods/wiki/Troubleshooter-Guide#onedrive) section on how to fix that
+* OneDrive: When OneDrive has broken folder permissions, the game will sometimes be able to remove the old mod installation, but fail at extracting the new files to the folder, leaving it empty and thus marked as "incompatible". Go to the [OneDrive](#onedrive) section on how to fix that
 
 ## OneDrive
 Windows 11 comes with OneDrive pre-enabled. This is very detrimental to the ONI modding experience, since it tends to fuck up folder permissions, preventing other applications from writing files.
