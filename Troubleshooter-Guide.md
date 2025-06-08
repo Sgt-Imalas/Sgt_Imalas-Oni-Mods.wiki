@@ -25,7 +25,7 @@ Windows 11 comes with OneDrive pre-enabled. This is very detrimental to the ONI 
 
 In case of ONI, which stores both mods and saves in your documents folder, this can cause your saves getting lost and your mods not updating properly.
 
-Should you have OneDrive, make sure to **disable it for your documents folders** to prevent it from doing that in the future.
+Should you have OneDrive, make sure to **disable it for your documents folder** to prevent it from doing that in the future.
 Then, to fix the permissions of your existing oni folders, follow the OneDrive guide in the [Klei Troubleshooter](https://support.klei.com/hc/en-us/articles/360029880551-Oxygen-Not-Included-Troubleshooting-Guide).
 
 Unsubscribing & Resubscribing while in the main menu _can_ potentially fix it temporarily for the mod in question too, but it is not a sustainable solution.
