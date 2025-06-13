@@ -10,8 +10,10 @@ If that does not work, make sure it's not one of the following issues:
 ## Endless restart loop
 Sometimes, a mod will seemingly go into a restart loop, requesting a restart each time you boot up the game.
 
-This is caused by either OneDrive or microsoft controlled folder access, but most likely the former.
+This is caused by either OneDrive, microsoft controlled folder access or simply an extraction error, but most likely the former.
 go to the [OneDrive](#onedrive) section on how to fix that.
+
+If you don't have OneDrive (and it's a potential extraction error,) restarting the game manually instead of using the auto restarter message can also solve the issue.
 
 ## Mod marked as incompatible
 A mod marked as suddenly incompatible is the result of an extraction error; the game failed to properly extract the mod zip to the mod folder.
