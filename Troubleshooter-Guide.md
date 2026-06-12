@@ -9,7 +9,9 @@ If that does not work, make sure it's not one of the following issues:
 
 ## Element mods (Ronivan's Legacy or Rocketry Expanded)
 Since the game's update to Unity6, Elemental mods have become incompatible with specific system configurations.
+
 If you are on Linux with Proton and can't get the mod to load - turn off Proton, your distro has become incompatible with element mods under proton (not all distros are affected, it does affect SteamDeck, does not affect Kubuntu)
+
 If you are on Windows, enable BottomUp-ASLR. See: https://www.reddit.com/r/RimWorld/comments/1hrnz18/fix_for_hugslib_blackscreen_when_startup/
 
 ## Endless restart loop
