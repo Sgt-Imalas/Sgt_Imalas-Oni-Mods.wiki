@@ -87,7 +87,7 @@ The headshape should have the symbols 0 - 3, the cheek should have the symbols 1
 
 ## Custom Animations
 Duplicants have a few separate animations that contain symbols. If you go for a custom symbol for one of the following, consider adding a anim to support these:
-[NOTE: THIS IS CURRENTLY NOT RELEASED YET; IT WILL BE ENABLED WITH THE PPP DLC RELEASE]
+
 ### Custom Eyes - Blinking
 Duplicants blinking with their eyes is defined in the kanim "anim_blinks". 
 
