@@ -19,6 +19,15 @@ Dupery Fixed supports bionic duplicant personalities.
 To define a custom personality as bionic, set the field `Model` to `BionicMinion`,
 More about that under "More Personality Fields"
 
+# Custom Amphibious Duplicants
+
+Dupery Fixed supports amphibious duplicant personalities.
+
+These require the [respective mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3753181401) to be active.
+
+To define a custom personality as amphibious, set the field `Model` to `AquaticMinion`,
+More about that under "More Personality Fields"
+
 # More Personality Fields
 
 Dupery Fixed adds a number of new fields you can set to further customize your duplicants.
