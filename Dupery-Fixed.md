@@ -13,9 +13,10 @@ Make sure you edit those files and not any remaining ones in the mod folder if y
 
 # Translations
 Dupery will automatically generate translation templates for dupery mods in a subfolder; 
+
 `mods/Steam/{duperyMod}/strings/_template.pot`.
 
-any translation files also belong in the same folder, they do not get loaded from a shared template path
+any translation files ({translationkey}.po) for a mod also belong in that folder, they do not get loaded from a shared template path
 
 # Custom Bionic Duplicants
 
