@@ -9,8 +9,12 @@ previously, the OVERRIDE files were stored directly in the mod folder. This led 
 
 To avoid this issue in the future, these files have been moved to `mods/config/DuperyConfigs`, where they are safe from mod update influx.
 
-
 Make sure you edit those files and not any remaining ones in the mod folder if you want to edit the personalities.
+
+#Translations
+Dupery will automatically generate translation templates for dupery mods in a subfolder; `mods/Steam/{duperyMod}/strings/_template.pot`.
+
+any translation files also belong in the same folder, they do not get loaded from a shared template path
 
 # Custom Bionic Duplicants
 
