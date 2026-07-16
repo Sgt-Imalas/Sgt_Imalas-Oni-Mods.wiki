@@ -11,6 +11,16 @@ To avoid this issue in the future, these files have been moved to `mods/config/D
 
 Make sure you edit those files and not any remaining ones in the mod folder if you want to edit the personalities.
 
+
+# Symbol loading from specific animations only
+If you have a mod that also adds other types of animations, you might want to use this.
+
+By default, dupery tries importing duplicant symbols from all animations it detects in the dupery addon's folders, this can cause issues with animations not meant for duplicants.
+
+if you have a folder `/anims/dupery_anims`, this symbol loading will be limited to animation sitting inside that folder, all other subdirectories of `/anims/` will be ignored.
+
+If you do not have such a folder, dupery will fall back to its default behavior of loading from all subdirectories (no change for existing mods needed).
+
 # Translations
 Dupery will automatically generate translation templates for dupery mods in a subfolder; 
 
