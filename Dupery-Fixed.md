@@ -78,7 +78,7 @@ The following fields are supported:
 |SpeechMouth|`{0,6,8}` or custom index| if the duplicant has a custom mouth (mouth 6 (robo mouth) and 8 (mustache mouth)), it needs this value set or the dupe will revert to the default mouth in idle conversations. When using a custom anim, make sure this value points at the correct symbol in that kanim Check the Custom Anim section below! | yes|
 |Eyes|check reference sheet| the eyes of the duplicant. If you make something custom here, make sure to also look into making a custom blinking anim. Check the Custom Anim section below! | yes|
 | Hair |check reference sheet| Hair (and everything else attached to the head) of the duplicant| yes |
-| Body |check reference sheet| the main body of the duplicant. if you have a custom body, make sure to include "torso" in its name | yes |
+| Body |check reference sheet| the main body of the duplicant| yes |
 | Belt |check reference sheet| the belt of the duplicant | yes |
 | Cuff |check reference sheet| the wrist cuffs of the duplicant. Ideally sync it with Hand| yes |
 | Foot|check reference sheet| the feet of the duplicant | yes |
